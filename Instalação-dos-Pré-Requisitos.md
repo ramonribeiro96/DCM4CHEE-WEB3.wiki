@@ -9,6 +9,8 @@ Nesse link terá um gerador de repositórios oficiais:<br/>
 Após adicionar os repositórios atualize utilizando:<br/>
 $apt-get update && apt-get upgrade<br/>
 
+atualizando(26/08)..
+
 
 
 
