@@ -1,5 +1,7 @@
 Instalação dos Arquivos<p>
-Primeiramente baixaremos todos os arquivos necessários:<p>
+Primeiramente baixaremos todos os arquivos necessários:<br/>
+[Releases](https://github.com/ramonribeiro96/DCM4CHEE/releases)
+<p>
 Iremos utilizar o JBOSS(4.2.3.GA), podemos fazer o download no site do SourceForge:<br/>
 [SourceForge - JBOSS](https://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/)<br/>
 ou <br/>
