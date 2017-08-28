@@ -26,8 +26,6 @@ $unzip dcm4chee-2.18.3-mysql.zip /opt/ <br/>
 $unzip dcm4chee-arr-4.1.0-mysql.zip /opt/ <br/>
 $unzip jboss-4.2.3.GA.zip /opt/ <br/>
 
-Atualizando...
-
 
 
 
