@@ -1,3 +1,4 @@
+Instalação dos Arquivos<p>
 Primeiramente baixaremos todos os arquivos necessários:<p>
 Iremos utilizar o JBOSS(4.2.3.GA), podemos fazer o download no site do SourceForge:<br/>
 [SourceForge - JBOSS](https://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/)<br/>
@@ -23,6 +24,8 @@ o meu ficou assim:<br/>
 $unzip dcm4chee-2.18.3-mysql.zip /opt/ <br/>
 $unzip dcm4chee-arr-4.1.0-mysql.zip /opt/ <br/>
 $unzip jboss-4.2.3.GA.zip /opt/ <br/>
+
+Atualizando...
 
 
 
